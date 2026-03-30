@@ -3,9 +3,10 @@
 Para exemplos práticos de implementação, consulte:
 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
 
-## 📁 Estrutura e Conteúdo
+## 📁 Estrutura do Repositório
 
 - [ ] `README.md` com no mínimo:
+  - [ ] título do projeto
   - [ ] descrição do projeto
   - [ ] instruções de execução
   - [ ] instruções de testes
@@ -13,29 +14,27 @@ Para exemplos práticos de implementação, consulte:
 
 - [ ] `.gitignore` adequado ao projeto
 
-- [ ] Template de Pull Request
+- [ ] `pull_request_template.md` definido
 
 - [ ] `CODEOWNERS` definido
-
-- [ ] Auto-assign (GitHub Actions ou equivalente)
 
 ---
 
 ## 🌿 Estratégia de Branches
 
-- [ ] Repositório deve conter as seguintes branches:
+- [ ] Branches padrão definidas:
 
   - [ ] `main` **ou** `master` — produção  
   - [ ] `development` — integração de desenvolvimento  
   - [ ] `homologation` — validação / pré-produção  
 
-- [ ] Branches devem ser apagadas após merge em `development`
+- [ ] Branches de trabalho devem ser apagadas após merge em `development`
 
 ---
 
 ## 🔒 Proteção de Branches
 
-- [ ] As seguintes branches devem ser protegidas:
+- [ ] Branches protegidas:
 
   - [ ] `main` **ou** `master`  
   - [ ] `development`  
@@ -53,6 +52,6 @@ Para exemplos práticos de implementação, consulte:
 
 ## ⚙️ Automação
 
-- [ ] Workflow de auto-assign presente:
+- [ ] Workflow de auto-assign configurado:
   - [ ] atribui autor como responsável
   - [ ] adiciona reviewers automaticamente
