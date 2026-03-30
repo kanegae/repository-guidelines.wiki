@@ -138,11 +138,3 @@ Ativar opção:
 ```
 Settings → General → Automatically delete head branches
 ```
-
----
-
-## 📌 Observações
-
-* Sempre manter `CODEOWNERS` atualizado
-* Revisar lista de reviewers periodicamente
-* Preferir uso de times ao invés de usuários individuais
