@@ -1,5 +1,8 @@
 # 📋 Checklist de Governança de Repositórios
 
+Para exemplos práticos de implementação, consulte:
+👉 [Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
+
 ## 📁 Estrutura e Conteúdo
 
 - [ ] `README.md` com no mínimo:
