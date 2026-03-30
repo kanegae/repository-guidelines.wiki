@@ -1,4 +1,4 @@
-# 🛠️ Guia de Implementação
+# 🛠️ Implementação
 
 Esta página contém exemplos e instruções práticas para implementar as diretrizes definidas no checklist.
 
