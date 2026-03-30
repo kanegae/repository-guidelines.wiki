@@ -1,8 +1,6 @@
 # 📋 Repository Guidelines
 
-Este espaço centraliza diretrizes de governança de repositórios.
-
-O objetivo é garantir consistência, qualidade e organização no desenvolvimento de software.
+Este espaço centraliza diretrizes de governança para repositórios, com foco na consistência, qualidade e organização do desenvolvimento de software.
 
 ---
 
@@ -17,21 +15,10 @@ Estabelecer um conjunto mínimo de regras para:
 
 ---
 
-## 📚 Conteúdo
+## 🚀 Como utilizar
 
-Nesta Wiki você encontrará:
-
-* Checklist de Governança de Repositórios
-* Padrões de branches
-* Regras de Pull Request
-* Automações recomendadas
-
----
-
-## 🚀 Por onde começar
-
-1. Consulte o Checklist
-2. Use o Guia de Implementação
+1. Consulte o **Checklist de Governança**
+2. Utilize o **Guia de Implementação** para aplicar as regras
 
 ---
 
@@ -44,7 +31,7 @@ Nesta Wiki você encontrará:
 
 ## 📌 Princípios
 
-As diretrizes seguem alguns princípios:
+As diretrizes seguem os seguintes princípios:
 
 * **Simplicidade** → evitar burocracia desnecessária
 * **Consistência** → todos os repositórios seguem o mesmo padrão
@@ -55,7 +42,7 @@ As diretrizes seguem alguns princípios:
 
 ## 🔄 Evolução
 
-Este conteúdo é evolutivo e pode ser atualizado conforme:
+Conteúdo evolutivo, atualizado conforme:
 
 * novas necessidades
 * melhorias de processo
@@ -63,6 +50,8 @@ Este conteúdo é evolutivo e pode ser atualizado conforme:
 
 ---
 
-## 📌 Observação
+## 📌 Observações
 
 Este repositório contém apenas documentação e padrões, não código de aplicação.
+
+As diretrizes podem ser adaptadas conforme o contexto de cada projeto.
