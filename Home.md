@@ -28,11 +28,10 @@ Nesta Wiki você encontrará:
 
 ---
 
-## 🚀 Como utilizar
+## 🚀 Por onde começar
 
-1. Consulte o checklist de governança
-2. Aplique as diretrizes nos repositórios
-3. Utilize como referência para novos projetos
+1. Consulte o Checklist
+2. Use o Guia de Implementação
 
 ---
 
