@@ -1,6 +1,6 @@
 # 🛠️ Guia de Implementação
 
-Esta página contém exemplos e instruções práticas para implementar as diretrizes definidas no checklist.
+Esta página apresenta exemplos e instruções práticas para implementar as diretrizes do checklist.
 
 ---
 
@@ -69,7 +69,7 @@ jobs:
   add-reviews:
     runs-on: ubuntu-latest
     steps:
-      - uses: kentaro-m/auto-assign-action@v2
+      - uses: kentaro-m/auto-assign-action@v2.0.0
         with:
           configuration-path: ".github/auto-assign.yml"
 ```
@@ -78,7 +78,7 @@ jobs:
 
 ### 2. Configuração
 
-Crie o arquivo:
+Crie o arquivo na raiz do repositório:
 
 ```
 .github/auto-assign.yml
@@ -121,7 +121,7 @@ Aplicar para:
 * `development`
 * `homologation`
 
-### Regras
+### Configurações recomendadas
 
 * exigir Pull Request para merge
 * bloquear push direto
