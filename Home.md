@@ -49,8 +49,8 @@ As diretrizes seguem alguns princípios:
 
 ## 🔗 Navegação
 
-- [Checklist de Governança de Repositórios](https://github.com/kanegae/repository-guidelines/wiki/Checklist-de-Governan%C3%A7a-de-Reposit%C3%B3rios)
-- [Implementação (exemplos práticos)](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
+- 📋 [Checklist de Governança](https://github.com/kanegae/repository-guidelines/wiki/Checklist)
+- 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Guia-de-Implementa%C3%A7%C3%A3o)
 
 ---
 
