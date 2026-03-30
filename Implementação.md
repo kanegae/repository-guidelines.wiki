@@ -146,11 +146,3 @@ Settings → General → Automatically delete head branches
 * Sempre manter `CODEOWNERS` atualizado
 * Revisar lista de reviewers periodicamente
 * Preferir uso de times ao invés de usuários individuais
-
----
-
-## 🔗 Referências
-
-* https://docs.github.com/en/repositories
-* https://docs.github.com/en/actions
-* https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features
