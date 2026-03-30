@@ -50,7 +50,7 @@ As diretrizes seguem alguns princípios:
 ## 🔗 Navegação
 
 - 📋 [Checklist de Governança](https://github.com/kanegae/repository-guidelines/wiki/Checklist)
-- 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Guia-de-Implementa%C3%A7%C3%A3o)
+- 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
 
 ---
 
