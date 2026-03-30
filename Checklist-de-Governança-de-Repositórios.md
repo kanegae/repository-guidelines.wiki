@@ -1,4 +1,4 @@
-# 📋 Checklist de Governança de Repositórios
+# 📋 Checklist de Governança
 
 Para exemplos práticos de implementação, consulte:
 👉 [Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
