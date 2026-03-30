@@ -35,6 +35,13 @@ Nesta Wiki você encontrará:
 
 ---
 
+## 🔗 Navegação
+
+- 📋 [Checklist de Governança](https://github.com/kanegae/repository-guidelines/wiki/Checklist)
+- 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
+
+---
+
 ## 📌 Princípios
 
 As diretrizes seguem alguns princípios:
@@ -43,13 +50,6 @@ As diretrizes seguem alguns princípios:
 * **Consistência** → todos os repositórios seguem o mesmo padrão
 * **Qualidade** → código revisado e validado
 * **Automação** → reduzir esforço manual sempre que possível
-
----
-
-## 🔗 Navegação
-
-- 📋 [Checklist de Governança](https://github.com/kanegae/repository-guidelines/wiki/Checklist)
-- 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
 
 ---
 
