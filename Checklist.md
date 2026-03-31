@@ -46,12 +46,17 @@ Para exemplos práticos de implementação, consulte:
   - [ ] merge apenas via Pull Request  
   - [ ] mínimo de **2 aprovações obrigatórias**  
   - [ ] pelo menos **1 aprovação de CODEOWNER**  
+  - [ ] aprovações inválidas após novos commits (dismiss stale approvals)  
+  - [ ] aprovação obrigatória do último commit  
+  - [ ] resolução obrigatória de todas as conversas  
+  - [ ] status checks configurados (quando aplicável)  
+  - [ ] branch deve estar atualizada antes do merge (quando aplicável)  
   - [ ] proteção contra exclusão das branches  
 
 ---
 
 ## ⚙️ Automação
 
-- [ ] Workflow de auto-assign configurado:
+- [ ] Workflow de auto-assign configurado (quando aplicável):
   - [ ] atribui autor como responsável
   - [ ] adiciona reviewers automaticamente
