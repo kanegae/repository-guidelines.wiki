@@ -150,7 +150,7 @@ Aplicar para:
 | Require approval of the most recent reviewable push | Exige aprovação após o último commit | enabled |
 | Require status checks to pass before merging | Exige que os checks (CI) passem antes do merge | enabled |
 | Require branches to be up to date before merging | Exige branch atualizada com a base | enabled |
-| Require conversation resolution before merging | Exige resolução de todos os comentários | disabled |
+| Require conversation resolution before merging | Exige resolução de todos os comentários | enabled |
 | Require signed commits | Exige commits assinados | disabled |
 | Require linear history | Impede merge commits (histórico linear) | disabled |
 | Require deployments to succeed before merging | Exige deploy bem-sucedido antes do merge | disabled |
