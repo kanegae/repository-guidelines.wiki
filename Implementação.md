@@ -147,7 +147,6 @@ Aplicar para:
 | Code Owners obrigatórios | enabled |
 | Aprovação do último commit | enabled |
 | Conversas resolvidas | enabled |
-| Branch atualizada antes do merge | enabled |
 | Restrict dismiss reviews | administrators only |
 | Bypass de PR | administrators only |
 
