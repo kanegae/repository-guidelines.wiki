@@ -13,12 +13,14 @@ Estabelecer um conjunto mínimo de regras para:
 * organizar o fluxo de desenvolvimento
 * reduzir riscos e inconsistências
 
+Inclui práticas de revisão obrigatória, proteção de branches e validações automatizadas (quando aplicável).
+
 ---
 
 ## 🚀 Como utilizar
 
-1. Consulte o **Checklist de Governança**
-2. Utilize o **Guia de Implementação** para aplicar as regras
+1. Valide o repositório utilizando o **Checklist de Governança**  
+2. Utilize o **Guia de Implementação** para configurar ou corrigir itens não conformes  
 
 ---
 
@@ -54,4 +56,4 @@ Conteúdo evolutivo, atualizado conforme:
 
 Este repositório contém apenas documentação e padrões, não código de aplicação.
 
-As diretrizes podem ser adaptadas conforme o contexto de cada projeto.
+As diretrizes podem ser adaptadas conforme o contexto de cada projeto, mantendo os princípios de governança definidos.
