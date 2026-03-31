@@ -141,23 +141,26 @@ Aplicar para:
 - Require review from Code Owners: enabled
 - Require approval of the most recent reviewable push: enabled
 - Require conversation resolution before merging: enabled
+- Restrict who can dismiss pull request reviews: default (administrators only)
 
 ### Status checks
 
 - Require status checks to pass before merging: enabled
 - Require branches to be up to date before merging: enabled
 
-> ⚠️ É obrigatório configurar pelo menos um status check (CI), caso contrário essa regra não terá efeito prático.
+> ⚠️ Obrigatório:
+> Deve existir pelo menos um workflow de CI configurado (ex: build, testes ou lint), caso contrário essas regras não terão efeito prático.
 
 ### Restrições
 
-- Restrict who can push to matching branches: enabled
+- Restrict who can push to matching branches: enabled (administrators e maintainers)
 - Allow force pushes: disabled
 - Allow deletions: disabled
 
 ### Observações
 
-- Administradores podem contornar regras (bypass), dependendo da configuração do repositório.
+- Administradores podem contornar regras (bypass), a menos que explicitamente desabilitado na configuração.
+- Essa configuração prioriza segurança e rastreabilidade, podendo aumentar o custo de alterações rápidas.
 
 ---
 
