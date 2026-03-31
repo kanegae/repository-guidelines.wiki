@@ -141,33 +141,29 @@ Aplicar para:
 
 | Regra (GitHub) | Descrição | Valor |
 |---------------|----------|------|
-| Require a pull request before merging | Exige Pull Request antes do merge | enabled |
+| Require a pull request before merging | Exige Pull Request (PR) antes do merge | enabled |
 | Require approvals | Número mínimo de aprovações | 2 |
 | Dismiss stale pull request approvals | Remove aprovações após novos commits | enabled |
 | Require review from Code Owners | Exige aprovação dos responsáveis definidos no CODEOWNERS | enabled |
-| Require approval of the most recent reviewable push | Exige aprovação após o último commit | enabled |
 | Restrict who can dismiss pull request reviews | Restringe quem pode invalidar reviews | administrators only |
 | Allow specified actors to bypass required pull requests | Permite ignorar as regras de Pull Request (PR) | administrators only |
-| Require conversation resolution before merging | Exige resolução de todos os comentários | enabled |
-
-### 🧪 Status checks
-
-| Regra (GitHub) | Descrição | Valor |
-|---------------|----------|------|
+| Require approval of the most recent reviewable push | Exige aprovação após o último commit | enabled |
 | Require status checks to pass before merging | Exige que os checks (CI) passem antes do merge | enabled |
 | Require branches to be up to date before merging | Exige branch atualizada com a base | enabled |
+| Require conversation resolution before merging | Exige resolução de todos os comentários | disabled |
+| Require signed commits | Exige commits assinados | disabled |
+| Require linear history | Impede merge commits (histórico linear) | disabled |
+| Require deployments to succeed before merging | Exige deploy bem-sucedido antes do merge | disabled |
+| Lock branch | Bloqueia a branch (somente leitura) | disabled |
+| Do not allow bypassing the above settings | Impede que administradores ignorem as regras | disabled |
+| Restrict who can push to matching branches | Restringe quem pode fazer push direto | administrators + maintainers |
+| Restrict pushes that create matching branches | Restringe criação de branches protegidas | disabled |
+| Allow force pushes | Permite force push | disabled |
+| Allow deletions | Permite deletar branch | disabled |
 
 > ⚠️ Obrigatório:
 > Deve existir pelo menos um workflow de CI configurado (ex: build, testes ou lint).
 > Sem isso, os status checks não bloqueiam o merge.
-
-### 🔐 Restrições
-
-| Regra (GitHub) | Descrição | Valor |
-|---------------|----------|------|
-| Restrict who can push to matching branches | Restringe quem pode fazer push direto | administrators + maintainers |
-| Allow force pushes | Permite force push | disabled |
-| Allow deletions | Permite deletar branch | disabled |
 
 ### 🧠 Observações
 
