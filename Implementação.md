@@ -113,7 +113,7 @@ numberOfReviewers: 0
 
 ## 🌿 Estratégia de Branches
 
-- main ou master → produção (protegida)
+- main (ou master) → produção (protegida)
 - development → integração contínua
 - homologation → validação antes de produção
 
@@ -125,7 +125,9 @@ numberOfReviewers: 0
 
 Configurar em:
 
+```
 Settings → Branches → Branch protection rules
+```
 
 Aplicar para:
 
@@ -142,6 +144,7 @@ Aplicar para:
 - Require approval of the most recent reviewable push: enabled
 - Require conversation resolution before merging: enabled
 - Restrict who can dismiss pull request reviews: default (administrators only)
+- Allow specified actors to bypass required pull requests: default (administrators only)
 
 ### Status checks
 
@@ -149,7 +152,8 @@ Aplicar para:
 - Require branches to be up to date before merging: enabled
 
 > ⚠️ Obrigatório:
-> Deve existir pelo menos um workflow de CI configurado (ex: build, testes ou lint), caso contrário essas regras não terão efeito prático.
+> Deve existir pelo menos um workflow de CI configurado (ex: build, testes ou lint).
+> Sem isso, os status checks não bloqueiam o merge.
 
 ### Restrições
 
@@ -159,7 +163,7 @@ Aplicar para:
 
 ### Observações
 
-- Administradores podem contornar regras (bypass), a menos que explicitamente desabilitado na configuração.
+- Administradores podem contornar regras (bypass), a menos que a opção "Do not allow bypassing the above settings" esteja habilitada.
 - Essa configuração prioriza segurança e rastreabilidade, podendo aumentar o custo de alterações rápidas.
 
 ---
