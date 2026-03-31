@@ -113,11 +113,11 @@ numberOfReviewers: 0
 
 ## 🌿 Estratégia de Branches
 
-Branches padrão:
+- main ou master → produção (protegida)
+- development → integração contínua
+- homologation → validação antes de produção
 
-* `main` ou `master` → produção
-* `development` → integração
-* `homologation` → validação
+> ℹ️ Todas devem possuir regras de proteção configuradas.
 
 ---
 
@@ -125,23 +125,39 @@ Branches padrão:
 
 Configurar em:
 
-```
 Settings → Branches → Branch protection rules
-```
 
 Aplicar para:
 
-* `main` ou `master`
-* `development`
-* `homologation`
+- main ou master
+- development
+- homologation
 
-### Configurações recomendadas
+### Configuração oficial
 
-* exigir Pull Request para merge (com revisão obrigatória)
-* bloquear push direto
-* mínimo de 2 aprovações
-* pelo menos 1 CODEOWNER
-* proteção contra exclusão
+- Require a pull request before merging: enabled
+- Require approvals: 2
+- Dismiss stale pull request approvals: enabled
+- Require review from Code Owners: enabled
+- Require approval of the most recent reviewable push: enabled
+- Require conversation resolution before merging: enabled
+
+### Status checks
+
+- Require status checks to pass before merging: enabled
+- Require branches to be up to date before merging: enabled
+
+> ⚠️ É obrigatório configurar pelo menos um status check (CI), caso contrário essa regra não terá efeito prático.
+
+### Restrições
+
+- Restrict who can push to matching branches: enabled
+- Allow force pushes: disabled
+- Allow deletions: disabled
+
+### Observações
+
+- Administradores podem contornar regras (bypass), dependendo da configuração do repositório.
 
 ---
 
