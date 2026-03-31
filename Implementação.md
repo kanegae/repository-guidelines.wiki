@@ -146,9 +146,9 @@ Aplicar para:
 | Dismiss stale pull request approvals | Remove aprovações após novos commits | enabled |
 | Require review from Code Owners | Exige aprovação dos responsáveis definidos no CODEOWNERS | enabled |
 | Require approval of the most recent reviewable push | Exige aprovação após o último commit | enabled |
-| Require conversation resolution before merging | Exige resolução de todos os comentários | enabled |
 | Restrict who can dismiss pull request reviews | Restringe quem pode invalidar reviews | administrators only |
 | Allow specified actors to bypass required pull requests | Permite ignorar as regras de Pull Request (PR) | administrators only |
+| Require conversation resolution before merging | Exige resolução de todos os comentários | enabled |
 
 ### 🧪 Status checks
 
