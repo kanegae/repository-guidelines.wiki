@@ -113,9 +113,11 @@ numberOfReviewers: 0
 
 ## 🌿 Estratégia de Branches
 
-- main (ou master) → produção (protegida)
-- development → integração contínua
-- homologation → validação antes de produção
+| Branch | Finalidade |
+|--------|----------|
+| main (ou master) | Produção (protegida) |
+| development | Integração contínua |
+| homologation | Validação antes de produção |
 
 > ℹ️ Todas devem possuir regras de proteção configuradas.
 
@@ -131,31 +133,34 @@ Settings → Branches → Branch protection rules
 
 Aplicar para:
 
-- main ou master
+- main (ou master)
 - development
 - homologation
 
-### Configuração oficial
+### 🧩 Configuração oficial
 
-- Require a pull request before merging: enabled
-- Require approvals: 2
-- Dismiss stale pull request approvals: enabled
-- Require review from Code Owners: enabled
-- Require approval of the most recent reviewable push: enabled
-- Require conversation resolution before merging: enabled
-- Restrict who can dismiss pull request reviews: default (administrators only)
-- Allow specified actors to bypass required pull requests: default (administrators only)
+| Regra | Valor |
+|------|------|
+| Pull request obrigatório | enabled |
+| Aprovações mínimas | 2 |
+| Dismiss stale approvals | enabled |
+| Code Owners obrigatórios | enabled |
+| Aprovação do último commit | enabled |
+| Conversas resolvidas | enabled |
+| Branch atualizada antes do merge | enabled |
+| Restrict dismiss reviews | administrators only |
+| Bypass de PR | administrators only |
 
-### Status checks
+### 🧪 Status checks
 
-- Require status checks to pass before merging: enabled
-- Require branches to be up to date before merging: enabled
+- Require status checks to pass before merging: enabled  
+- Require branches to be up to date before merging: enabled  
 
 > ⚠️ Obrigatório:
 > Deve existir pelo menos um workflow de CI configurado (ex: build, testes ou lint).
 > Sem isso, os status checks não bloqueiam o merge.
 
-### Restrições
+### 🔐 Restrições
 
 - Restrict who can push to matching branches: enabled (administrators e maintainers)
 - Allow force pushes: disabled
@@ -164,7 +169,7 @@ Aplicar para:
 ### Observações
 
 - Administradores podem contornar regras (bypass), a menos que a opção "Do not allow bypassing the above settings" esteja habilitada.
-- Essa configuração prioriza segurança e rastreabilidade, podendo aumentar o custo de alterações rápidas.
+- Essa configuração prioriza segurança e rastreabilidade, podendo aumentar o tempo de integração de mudanças.
 
 ---
 
