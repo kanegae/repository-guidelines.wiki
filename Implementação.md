@@ -15,13 +15,54 @@ Crie o arquivo na raiz do repositório:
 Conteúdo:
 
 ```markdown
-Link da atividade: [insira aqui o título da atividade](insira aqui o link da atividade)
+# Atividade: [Nome da atividade](link)
 
-**Start Activity Comment**
+## Contexto
 
-Descreva aqui o que foi feito no pull request.
+**Local do problema**  
+<!-- Em qual tela/fluxo o problema ocorria -->
 
-**End Activity Comment**
+- ...
+
+**Problema identificado**  
+<!-- Descreva o comportamento que não pode mais ocorrer -->
+
+- ...
+
+**Solução aplicada**  
+<!-- O que foi feito para resolver -->
+
+- ...
+
+**Como testar**  
+<!-- Passos claros para reproduzir o cenário e validar a correção -->
+
+- ...
+
+## Documentação / Screenshots / Vídeos (opcional)
+<!--
+Inclua evidências para facilitar a revisão (quando houver):
+- links de documentação
+- screenshots, GIFs ou vídeos
+-->
+
+- Sem documentação complementar
+
+## Tipo da mudança
+
+- [ ] Nova funcionalidade
+- [ ] Correção de bug
+- [ ] Melhoria/refatoração sem alterar comportamento
+- [ ] Alteração de configuração/workflow
+
+## Dependências de outras PRs
+
+- [ ] Sim
+- [x] Não
+
+Se sim, liste os links:
+
+- Sem PRs relacionadas
 ```
 
 ---
