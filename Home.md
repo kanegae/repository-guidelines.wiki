@@ -17,7 +17,7 @@ Inclui práticas de revisão obrigatória, proteção de branches e validações
 
 ---
 
-## 🚀 Como utilizar
+## 🚀 Como Utilizar
 
 1. Valide o repositório utilizando o **Checklist de Governança**  
 2. Utilize o **Guia de Implementação** para configurar ou corrigir itens não conformes  
