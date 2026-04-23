@@ -1,6 +1,6 @@
 # 🌿 GitFlow Simplificado
 
-## 🧱 Estrutura base
+## 🧱 Estrutura Base
 
 * **`master` / `main`** → produção (estável)
 * **`development`** → desenvolvimento
@@ -8,7 +8,7 @@
 
 ---
 
-## 🏷️ Nomenclatura de branches
+## 🏷️ Nomenclatura de Branches
 
 * **Feature (melhorias / novas funcionalidades)**
 
@@ -66,7 +66,7 @@
 
 ---
 
-## 🔄 Fluxo básico
+## 🔄 Fluxo Básico
 
 * Criar **feature/bugfix/docs/chore/refactor/test/build** a partir de `development` → merge em `development`
 * Criar **release** a partir de `development` → enviar para `homologation` → depois `master/main`
@@ -74,7 +74,7 @@
 
 ---
 
-## ✅ Boas práticas
+## ✅ Boas Práticas
 
 * Usar nomes curtos e descritivos
 * Separar palavras com hífen (`-`)
