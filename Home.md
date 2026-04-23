@@ -28,6 +28,7 @@ Inclui práticas de revisão obrigatória, proteção de branches e validações
 
 - 📋 [Checklist de Governança](https://github.com/kanegae/repository-guidelines/wiki/Checklist)
 - 🛠️ [Guia de Implementação](https://github.com/kanegae/repository-guidelines/wiki/Implementa%C3%A7%C3%A3o)
+- 🌿 [Governança de Branches](https://github.com/kanegae/repository-guidelines/wiki/Governan%C3%A7a-de-Branches)
 
 ---
 
