@@ -180,7 +180,7 @@ Aplicar para:
 - development
 - homologation
 
-### 🧩 Configuração oficial
+### 🧩 Configuração Oficial
 
 | Regra (GitHub) | Descrição | Valor |
 |---------------|----------|------|
@@ -215,7 +215,7 @@ Aplicar para:
 
 ---
 
-## 🧹 Limpeza de branches
+## 🧹 Limpeza de Branches
 
 Remove automaticamente branches de trabalho após o merge.
 
