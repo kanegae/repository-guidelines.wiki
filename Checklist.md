@@ -30,6 +30,14 @@ Para exemplos práticos de implementação, consulte:
 
 - [ ] Branches de trabalho devem ser apagadas após merge em `development`
 
+- [ ] Padrão de nomenclatura de branches definido:
+
+  - [ ] Uso de prefixos padronizados (feature/, bugfix/, hotfix/, release/, etc.)
+  - [ ] Nomes seguem padrão descritivo e consistente
+
+> ℹ️ A nomenclatura e o uso de branches devem seguir o padrão definido em:
+> [🌿 Governança de Branches](https://github.com/kanegae/repository-guidelines/wiki/Governan%C3%A7a-de-Branches)
+
 ---
 
 ## 🔒 Proteção de Branches
