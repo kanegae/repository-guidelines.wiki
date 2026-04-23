@@ -160,7 +160,9 @@ numberOfReviewers: 0
 | development | Integração contínua |
 | homologation | Validação antes de produção |
 
-> ℹ️ Todas devem possuir regras de proteção configuradas.
+> ℹ️ Todas devem possuir regras de proteção configuradas.  
+> ℹ️ A nomenclatura e o uso de branches devem seguir o padrão definido em: [🌿 Governança de Branches](https://github.com/kanegae/repository-guidelines/wiki/Governan%C3%A7a-de-Branches)  
+> ℹ️ Branches de trabalho devem seguir prefixos padronizados (feature/, bugfix/, hotfix/, release/, etc.)  
 
 ---
 
